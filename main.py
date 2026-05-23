@@ -1,4 +1,7 @@
 # Импортируйте необходимые модули
+import time
+import datetime
+import math
 
 FORMAT =  # Запишите формат полученного времени.
 WEIGHT = 75  # Вес.
